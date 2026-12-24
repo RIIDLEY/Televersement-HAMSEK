@@ -8,7 +8,7 @@ J'ai utilisé WAMP pour travailler sur ce projet.
 
 ## Comment l'installer
 
-Il faut créer un nouvelle utilisateur MySQL/MariaDB avec comme login : "televersement-hamsek" et comme mot de passe : "WP625MEU3koyiUzY"  
+Il faut créer un nouvelle utilisateur MySQL/MariaDB avec comme login : "televersement-hamsek" et comme mot de passe : "votre_mot_de_passe" (à choisir, puis à reporter dans `Utils/credentials.php`)  
 Par la suite lancez le script SQL DB-Televersement.sql qui se trouve dans le dossier Utils.  
 Il permet de créer la base de données ainsi que la table nécessaire pour le systeme de televersement.  
 Ensuite vous pouvez mettre le dossier contenant le site dans votre dossier qui permet de le lancer avec Apache.  
@@ -18,4 +18,4 @@ Allez sur votre navigateur Web, puis à l'adresse localhost/Televersement-HAMSEK
 
 Pour la base de données
 * Login : televersement-hamsek
-* Mot de passe : WP625MEU3koyiUzY
+* Mot de passe : votre_mot_de_passe
